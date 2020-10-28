@@ -1,5 +1,3 @@
-# PayPal Payments
-
 ## ▶️ Getting Started
 
 1. Open terminal & clone the repo in your project directory
