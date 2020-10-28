@@ -1,0 +1,1 @@
+Official PayPal API Documentation - [https://developer.paypal.com/docs/api/reference/api-requests/](https://developer.paypal.com/docs/api/reference/api-requests/)
