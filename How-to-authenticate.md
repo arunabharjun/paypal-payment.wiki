@@ -1,5 +1,3 @@
-# How to Authenticate
-
 **[USING THE AXIOS HTTP CLIENT]**
 
 The PayPal official documentation directs us to use the header to pass the "Authentication" in header with either "Bearer <token>" or "Basic <Client_ID>:<Sceret>". But we are going to use a different approach. While sending the request, regardless of any method (GET, POST, etc), we are going to make use of the "auth" object **outside the header object** in place of "Basic <Client_ID>:<Sceret>" in the header. 
