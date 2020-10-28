@@ -9,8 +9,7 @@
 🗂**views** (contains all the ejs view files)
 
 📄**config.js** (sets the environment variables from the 📄.env file)
-
-     Please refer to [this link](https://github.com/arunabharjun/paypal-payment/wiki/A.-PayPal-Payments#%EF%B8%8F-getting-started) to understand how to set up the 📄.env file.
+  Please refer to [this link](https://github.com/arunabharjun/paypal-payment/wiki/A.-PayPal-Payments#%EF%B8%8F-getting-started) to understand how to set up the 📄.env file.
 
 📄**index.js** (the main server driver file)
 
